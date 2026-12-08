@@ -916,7 +916,7 @@
         <span id="traineeNameDisplay">點此登錄學員身分</span>
       </div>
       <div class="trainee-progress-badge" id="traineeProgressDisplay">
-        研讀進度 0/9
+        研讀進度 0/10
       </div>
     </div>
 
@@ -937,8 +937,9 @@
     <button class="tab-btn" id="tabBtn5" onclick="switchCategory(5)"><span class="tab-check">✅</span>5. 湯芋圓系列</button>
     <button class="tab-btn" id="tabBtn6" onclick="switchCategory(6)"><span class="tab-check">✅</span>6. 飲品系列</button>
     <button class="tab-btn" id="tabBtn7" onclick="switchCategory(7)"><span class="tab-check">✅</span>7. 加料&規格</button>
-    <button class="tab-btn" id="tabBtn8" onclick="switchCategory(8)"><span class="tab-check">✅</span>8. 工作規範</button>
-    <button class="tab-btn" id="tabBtn9" onclick="switchCategory(9)"><span class="tab-check">✅</span>9. 菜單商品</button>
+    <button class="tab-btn" id="tabBtn8" onclick="switchCategory(8)"><span class="tab-check">✅</span>8. 工作岡位學習</button>
+    <button class="tab-btn" id="tabBtn9" onclick="switchCategory(9)"><span class="tab-check">✅</span>9. 工作規範</button>
+    <button class="tab-btn" id="tabBtn10" onclick="switchCategory(10)"><span class="tab-check">✅</span>10. 菜單商品</button>
   </nav>
 
   <!-- 主內容區塊 -->
@@ -968,8 +969,8 @@
         <div class="quiz-choice-card" onclick="startFinalExamFromChooser()">
           <div class="quiz-choice-icon">🏆</div>
           <div class="quiz-choice-info">
-            <div class="quiz-choice-title">【全模組】綜合總考核 (25題)</div>
-            <div class="quiz-choice-desc">涵蓋 7 大系列全部標準規範，共 25 題，依答對比例計分，滿分 100 分（80分合格）。門市正式結訓考核！</div>
+            <div class="quiz-choice-title" id="finalChooserTitle">【全模組】綜合總考核</div>
+            <div class="quiz-choice-desc" id="finalChooserDesc">涵蓋全部系列標準規範，依答對比例計分，滿分 100 分（80分合格）。門市正式結訓考核！</div>
           </div>
           <div style="color: #d97706; font-weight: 700;">➔</div>
         </div>
@@ -1277,7 +1278,7 @@
         "name": "綜合仙草凍",
         "main_ingredient": "仙草凍 170g",
         "sugar_level": "6分糖",
-        "ingredients": "配料同綜合豆花 (選3料各2/3匙)；燕麥60g (2/3匙)",
+        "ingredients": "任選3料（每項依標準份量）：紅豆50g、綠豆50g、彎豆50g、花生35g、粉圓45g、芋圓4顆+地瓜圓2顆、湯圓35g、芋頭45g+芋頭汁2/3匙、燕麥60g、愛玉50g、仙草50g、薏仁粒60g",
         "soup_base": "花生湯 > 紅豆湯 > 綠豆湯 > 甜湯 (雙豆類為甜湯)",
         "notes": [
           "仙草需切成2cm井字立方體，瀝汁後秤取170g。"
@@ -2201,6 +2202,89 @@
   },
   "8": {
     "id": 8,
+    "title": "工作岡位學習",
+    "core_ratio": "依工作規範落實顧客需求確認、正確收銀與出餐、站點協作及食品安全。",
+    "prep_sequence": "聆聽確認 -> 正確點餐與結帳 -> 依標籤做餐 -> 核對裝湯 -> 唱號交餐 -> 清潔歸位。",
+    "golden_rules": [
+      "忙碌時按步驟確認，不因趕速度而點錯、做錯、收錯或交錯餐。",
+      "點餐、做餐、裝湯及交餐均需核對標籤、品項、配料、數量與單號。",
+      "各工作站互相支援，並依工作優先順序處理工作。",
+      "遵守先進先出、標示進貨日期、檢查保存期限及防止異物污染。"
+    ],
+    "items": [
+      {
+        "name": "點餐與確認流程",
+        "main_ingredient": "先確認內用或外帶",
+        "sugar_level": "",
+        "ingredients": "內用輸入桌號，外帶輸入外帶。仔細聆聽顧客需求，依序確認品項系列、品項內容及客製需求（冰/熱、甜度、碎冰量；未註明即去冰）。全部點完後複誦確認，再詢問統編/載具、支付方式；付款完成後提供發票（存載具者除外）、明細及集點卡，並提醒取餐號碼。",
+        "soup_base": "依顧客需要詢問是否需要袋子",
+        "notes": [
+          "客人多或少時仍須多聽、多確認；若點錯，及時為顧客更改。",
+          "客人選擇配料或選項時，提醒主手注意標籤貼紙資訊。",
+          "袋子需求須確實詢問。",
+          "櫃檯做好內用、外帶、自取分流：內用排隊結帳、外帶依序點餐結帳、自取結帳後在旁等餐；電話自取優先度最後。"
+        ]
+      },
+      {
+        "name": "結帳與收銀",
+        "main_ingredient": "唱收唱付、核對找零",
+        "sugar_level": "",
+        "ingredients": "使用鈔票及硬幣的拿取順序與唱收唱付方式，找零時再次確認。紙鈔可能夾鈔，須以手搓方式確認張數。外送、自取待付款訂單於顧客完成付款後記得結帳。",
+        "soup_base": "確認款項收妥後完成結帳",
+        "notes": ["關帳時仔細核對數字，避免錯誤造成帳目短溢。"]
+      },
+      {
+        "name": "做餐與裝湯",
+        "main_ingredient": "依品項標準量給料",
+        "sugar_level": "",
+        "ingredients": "依品目量給料，不可少給；可多給的範圍為+10g內。依標籤貼紙確認餐點，空碗移至物料前再裝料，避免移動時掉料。裝湯時作為第二道檢查，核對標籤配料與碗內內容一致；熱湯隨時補好，燒仙草預備第二鍋熱湯。",
+        "soup_base": "裝湯前再次確認標籤與配料一致",
+        "notes": ["可在心中默念標籤文字，確認後再製作及裝湯。"]
+      },
+      {
+        "name": "工作站互相協助",
+        "main_ingredient": "依站點優先順序支援",
+        "sugar_level": "",
+        "ingredients": "主手優先順序：做餐、備料及補備品、裝湯及補湯、收桌及洗碗。副手優先順序：點餐、裝湯/補料/補湯及補備品、收桌及洗碗。",
+        "soup_base": "依現場需求互相支援",
+        "notes": ["忙碌時依優先順序協作，不遺漏點餐、出餐及補料工作。"]
+      },
+      {
+        "name": "接聽電話與填寫訂單",
+        "main_ingredient": "確認外送或自取",
+        "sugar_level": "",
+        "ingredients": "確認顧客姓氏稱呼及聯絡電話，確認餐點內容與數量並完整記錄、複誦確認；主動詢問袋子（購買或自備）、餐具及點數折扣需求，確認取餐/外送時間，告知發票處理方式。完成後將完整訂單交櫃檯輸入，並註明總數量及顧客需求。",
+        "soup_base": "自取或外送需求均須清楚註記",
+        "notes": ["現場排隊忙碌時，櫃檯人員不接電話，由第二人接聽並記下點餐內容，再交櫃檯輸入。"]
+      },
+      {
+        "name": "給餐與交付",
+        "main_ingredient": "核對品項、數量及單號",
+        "sugar_level": "",
+        "ingredients": "先確認顧客所點數量及所有餐點屬於同一筆單號。餐點確認無誤後唱號，核對顧客單號/內容與手邊餐點相符，禮貌詢問是否需要餐具；正確交付顧客後再離開。",
+        "soup_base": "避免將A單餐點交給B單顧客",
+        "notes": ["封膜後交餐前仍須核對編號與餐點名稱。"]
+      },
+      {
+        "name": "食品安全與衛生",
+        "main_ingredient": "先進先出並檢查保存期限",
+        "sugar_level": "",
+        "ingredients": "同品項依進貨先後順序使用；進貨時標示日期。每日確認保存期限較短的品項（如牛奶），取用時再次檢查日期。清潔後及使用前檢查鍋具、撈勺、攪拌器等是否殘留鋼刷或菜瓜布絲等異物。",
+        "soup_base": "多一份確認，少一份危機",
+        "notes": ["清洗完成後再次確認用具乾淨；使用完畢物品歸位。"]
+      },
+      {
+        "name": "其他營運與閉店事項",
+        "main_ingredient": "依步驟完成檢查",
+        "sugar_level": "",
+        "ingredients": "清洗物品後再確認清潔完成，所有物品使用後歸位。製作時看清標籤內容，封膜交餐時核對單號與品名。忙碌時逐步確認；電話訂單由第二人協助櫃檯。閉店檢查物品歸位、電燈/電視關閉、垃圾丟棄及桌面與其他區域清潔。",
+        "soup_base": "關帳前仔細確認數字",
+        "notes": ["避免因趕下班或尖峰忙碌而漏掉清潔、歸位、交餐或關帳檢查。"]
+      }
+    ]
+  },
+  "9": {
+    "id": 9,
     "title": "工作規範",
     "core_ratio": "依員工守則及管理辦法第六條至第十條執行，將顧客安全、食品品質、門市秩序及誠信原則列為日常最高標準。",
     "prep_sequence": "SOP作業 -> 品質與衛生檢查 -> 異常通報 -> QSC品質控管 -> 現場清潔整理。",
@@ -2215,7 +2299,7 @@
       {
         "name": "第六條 SOP標準作業",
         "main_ingredient": "依流程完成作業",
-        "sugar_level": "不適用",
+        "sugar_level": "",
         "ingredients": "依照SOP標準流程與食品安全規定進行出餐；品質與數量出餐後仍須進一步校正；檢查作業方法是否符合規範。",
         "soup_base": "異常不作業、依規通報",
         "notes": ["出餐前須確認食材品質、重量與分量，若疑慮立即補滿或更換。"]
@@ -2223,7 +2307,7 @@
       {
         "name": "第七條 衛生管理",
         "main_ingredient": "洗手及保持工作區清潔",
-        "sugar_level": "不適用",
+        "sugar_level": "",
         "ingredients": "上班前、如廁後、工作中及接觸髒物後須洗手。不得口含物品、痰、內衣、外衣；工作區內禁止吸菸、喝酒、嚼檳榔。",
         "soup_base": "保持清潔、整潔、無污染",
         "notes": ["刀具與器具須清潔消毒；工作區地面保持乾燥與整齊。"]
@@ -2231,7 +2315,7 @@
       {
         "name": "第八條 安全管理",
         "main_ingredient": "事故預防與緊急通報",
-        "sugar_level": "不適用",
+        "sugar_level": "",
         "ingredients": "發生設備損壞、災害或重大事故時立即通報主管並進行後續評估與修繕；操作器具時注意安全；危害性化學品集中管理。",
         "soup_base": "先確保人身安全",
         "notes": ["如需外出、交接或關閉設備，須依主管指示及門市規範處理。"]
@@ -2239,7 +2323,7 @@
       {
         "name": "第九條 服務",
         "main_ingredient": "以顧客需求為優先",
-        "sugar_level": "不適用",
+        "sugar_level": "",
         "ingredients": "以親切態度面對顧客；不與顧客爭執、抱怨或散播負面言論；若無法處理須請主管協助並持續教育訓練。",
         "soup_base": "禮貌、專業、尊重",
         "notes": ["不接受違反門市利益的要求，需依規範與顧客溝通並回報主管。"]
@@ -2247,15 +2331,15 @@
       {
         "name": "第十條 誠信與誠實",
         "main_ingredient": "誠實工作、正確記錄",
-        "sugar_level": "不適用",
+        "sugar_level": "",
         "ingredients": "工作期間請保持正直信賴；若發現不當行為、損害或經濟資產不正當使用，須立即通報主管並配合調查。",
         "soup_base": "不得私拿門市財物或私帶設備離店",
         "notes": ["針對日常消耗品、設備與庫存應依管理規範建立紀錄；禁止私自帶走產品、原料或設備。"]
       }
     ]
   },
-  "9": {
-    "id": 9,
+  "10": {
+    "id": 10,
     "title": "菜單商品",
     "core_ratio": "依最新菜單商品圖片核對品項、配料與規格；商品名稱、甜度、容量及加料規範以門市現行菜單為準。",
     "prep_sequence": "查看菜單分類 -> 確認商品規格 -> 核對配料與加購區 -> 完成商品學習。",
@@ -2289,11 +2373,24 @@
       5: "湯芋圓系列",
       6: "飲品系列",
       7: "加料&規格",
-      8: "工作規範",
-      9: "菜單商品"
+      8: "工作岡位學習",
+      9: "工作規範",
+      10: "菜單商品"
     };
 
     categoryQuizBank["8"] = [
+      {"q":"點餐時，最完整的顧客需求確認流程為何？","options":["只確認品項與數量","確認內用/外帶、品項與客製需求，複誦確認後詢問載具、支付方式並提醒取餐號碼","先收款再自行決定甜度","只問冰量，其他依平常做法"],"ans":1},
+      {"q":"紙鈔可能發生夾鈔時，應如何確認張數？","options":["只看鈔票厚度","以手搓方式確認張數","不需確認，直接收進錢櫃","交由顧客自行確認"],"ans":1},
+      {"q":"依工作規範做餐給料時，正確原則為何？","options":["可少給一些以控制成本","依品目量給料，不可少給；可多給的範圍在+10g內","全部依目測，不需參照標籤","先做餐再看標籤"],"ans":1},
+      {"q":"裝湯時如何進行第二道檢查？","options":["只確認湯有裝滿","核對標籤上的配料與碗內內容一致，並維持熱湯供應","直接依記憶裝湯","先封膜再確認內容"],"ans":1},
+      {"q":"主手的工作優先順序為何？","options":["收桌洗碗 -> 裝湯 -> 做餐 -> 備料","做餐 -> 備料及補備品 -> 裝湯及補湯 -> 收桌及洗碗","接電話 -> 結帳 -> 洗碗 -> 做餐","所有工作同時進行，不需排序"],"ans":1},
+      {"q":"現場排隊忙碌時有電話打進來，櫃檯人員應如何處理？","options":["櫃檯暫停點餐接電話，讓隊伍等待","由第二人接聽並記下點餐內容，再交給櫃檯輸入訂單","不接電話也不留紀錄","請顧客到店再重新點餐"],"ans":1},
+      {"q":"交餐前最重要的核對方式為何？","options":["只確認顧客姓名","核對顧客所點數量、同一單號、餐點內容與手邊餐點相符，再唱號交付","先把餐交給排隊最前方的人","只看封膜是否完整"],"ans":1},
+      {"q":"清潔鍋具、撈勺、攪拌器後，如何預防異物混入餐點？","options":["只要洗過即可，不需再檢查","清潔完成後及使用前再次檢查是否殘留鋼刷或菜瓜布絲","只檢查鍋具，其他用具不用檢查","等顧客發現再處理"],"ans":1},
+      {"q":"牛奶等保存期限較短的食材，取用時應如何處理？","options":["只在進貨當天檢查一次","每日確認保存期限，拿取時再次檢查日期並遵守先進先出","新進貨先使用","不需標示進貨日期"],"ans":1}
+    ];
+
+    categoryQuizBank["9"] = [
       {"q":"員工守則第六條SOP標準作業的核心要求為何？","options":["只需依顧客口味快速出餐","依SOP流程與食品安全規定出餐，出餐後仍須檢查品質與數量","只需將商品裝滿即可","遇到異常可自行判斷不需通報"],"ans":1},
       {"q":"第七條衛生管理規定中，哪些時間及場所需要特別注意？","options":["僅開店前洗手一次即可","接觸食品前、如廁後及工作中接觸髒物後均須洗手，工作區禁止吸菸、喝酒及嚼檳榔","工作區可喝飲料並口含食品","只要戴口罩即可不需洗手"],"ans":1},
       {"q":"第八條安全管理遇到設備損壞、災害或重大事故時應如何處理？","options":["自行修理後不通報","立即通報主管並進行後續評估與修繕，操作時確保安全","先繼續營業再處理","只通知同事不通知主管"],"ans":1},
@@ -2301,7 +2398,7 @@
       {"q":"第十條誠信原則禁止哪些行為？","options":["使用門市物料及設備完成本職工作","私拿門市財物、私帶設備離店或不正當使用門市資產","依規記載工時與庫存","配合主管調查異常"],"ans":1}
     ];
 
-    categoryQuizBank["9"] = [
+    categoryQuizBank["10"] = [
       {"q":"查閱菜單商品時應核對哪些資訊？","options":["僅核對商品名稱","商品名稱、基底、配料、甜度、容量及加購選項","僅核對價格","僅核對圖片顏色"],"ans":1},
       {"q":"菜單商品規格與舊資料不同時應如何處理？","options":["沿用最熟悉的舊規格","以最新菜單商品圖片及主管確認資料為準","自行任意決定規格","暫停學習待主管口頭通知"],"ans":1},
       {"q":"客人詢問配料或甜度時應依據什麼說明？","options":["依個人經驗隨意回答","依菜單內容及本系統標準規格完整說明","只說可加不可加","請客人自行查看菜單"],"ans":1},
@@ -2310,6 +2407,9 @@
     ];
 
     comprehensiveQuizBank.push(
+      {"cat":"工作岡位學習","q":"顧客點餐完成後，出餐前應如何確認訂單正確？","options":["直接送出，不用複誦","先複誦品項與客製需求，確認後再完成下單與付款流程","只確認付款金額","由店員自行決定客製需求"],"ans":1},
+      {"cat":"工作岡位學習","q":"外送或自取電話訂單應記錄哪些資訊？","options":["只記顧客姓氏","需求類型、聯絡方式、餐點與數量、取餐/外送時間及其他需求，並複誦確認","只記餐點名稱","等顧客到店再確認"],"ans":1},
+      {"cat":"工作岡位學習","q":"如何避免交餐時把不同訂單的餐點交錯？","options":["按顧客站的位置交付","核對數量、同一筆單號、餐點內容並唱號確認","只看封膜是否完整","先把所有餐點集中交付"],"ans":1},
       {"cat":"工作規範","q":"工作區接觸食品前及如廁後應先做什麼？","options":["直接出餐","充分洗手並保持乾淨衛生","只戴手套不洗手","先整理商品再洗手"],"ans":1},
       {"q":"工作區是否可以吸菸、喝酒或嚼檳榔？","options":["工作空檔可","不可以，工作區須禁止吸菸、喝酒及嚼檳榔","只在後場可以","只有吸菸可以"],"ans":1},
       {"cat":"菜單商品","q":"菜單商品規格是否與舊資料不一致時應以何者為準？","options":["以最熟悉的舊規格為準","以最新菜單商品圖片及主管確認資料為準","依員工個人偏好為準","以客人要求為準"],"ans":1},
@@ -2320,6 +2420,12 @@
     let currentCategory = 1;
     let isSearchMode = false;
     let completedCategories = JSON.parse(localStorage.getItem('sop_completed_cats') || '[]');
+    if (localStorage.getItem('sop_progress_version') !== '2') {
+      completedCategories = completedCategories.map(categoryId => categoryId === 8 ? 9 : categoryId === 9 ? 10 : categoryId);
+      completedCategories = [...new Set(completedCategories)];
+      localStorage.setItem('sop_completed_cats', JSON.stringify(completedCategories));
+      localStorage.setItem('sop_progress_version', '2');
+    }
     let traineeProfile = JSON.parse(localStorage.getItem('sop_trainee_profile') || '{"name":"","branch":""}');
     let gasApiUrl = localStorage.getItem('sop_gas_api_url') || 'https://script.google.com/macros/s/AKfycbzv2tMq5PKoIxRfolM9C5s9M6zrzUA0Fgp5vjTg3y3hvTcPCXHa4n4DjJccc_Y1qrIUWA/exec';
     
@@ -2348,10 +2454,10 @@
       }
 
       const count = completedCategories.length;
-      progEl.innerText = `研讀進度 ${count}/9`;
+      progEl.innerText = `研讀進度 ${count}/10`;
 
       // 更新 Tab 上的勾勾
-      for (let i = 1; i <= 9; i++) {
+      for (let i = 1; i <= 10; i++) {
         const btn = document.getElementById(`tabBtn${i}`);
         if (btn) {
           if (completedCategories.includes(i)) {
@@ -2394,7 +2500,7 @@
       const isCompleted = completedCategories.includes(catId);
       const catShortName = categoryNames[catId] || cat.title.split(' ')[0];
 
-      if (catId <= 6 || catId === 8) {
+      if (catId <= 6 || catId === 8 || catId === 9) {
         let html = `
           <div class="cat-hero">
             <h2>🏷️ ${cat.title}</h2>
@@ -2411,7 +2517,7 @@
             <div class="item-card">
               <div class="item-header">
                 <h3 class="item-title">${item.name}</h3>
-                <span class="item-sugar-badge">${item.sugar_level}</span>
+                ${item.sugar_level ? `<span class="item-sugar-badge">${item.sugar_level}</span>` : ''}
               </div>
               <div class="item-specs">
                 <div class="spec-row">
@@ -2539,7 +2645,7 @@
           </div>
         `;
         container.innerHTML = html;
-      } else if (catId === 9) {
+      } else if (catId === 10) {
         let html = `
           <div class="cat-hero">
             <h2>📋 ${cat.title}</h2>
@@ -2548,7 +2654,7 @@
           </div>
           <div class="item-card" style="padding: 12px;">
             <h3 style="margin: 0 0 10px 4px;">最新菜單商品圖片</h3>
-            <img src="202612_菜單 _ 商品圖片_261208.jpg" alt="統元豆花菜單商品圖片" style="width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--border);">
+            <img src="202612_%E8%8F%9C%E5%96%AE%20_%20%E5%95%86%E5%93%81%E5%9C%96%E7%89%87_261208.jpg" alt="統元豆花菜單商品圖片" style="width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--border);">
           </div>
           <div class="rules-section">
             <div class="rules-title">📌 菜單商品學習重點</div>
@@ -2557,12 +2663,12 @@
             </ul>
           </div>
           <div class="completion-box">
-            <button class="completion-btn ${isCompleted ? 'btn-done' : 'btn-not-done'}" onclick="toggleCategoryCompletion(9)">
+            <button class="completion-btn ${isCompleted ? 'btn-done' : 'btn-not-done'}" onclick="toggleCategoryCompletion(10)">
               <span>${isCompleted ? '✅ 本系列已完成研讀 (點擊取消)' : '📌 標記【菜單商品】已完成研讀'}</span>
             </button>
             <div class="category-quiz-bottom-box">
-              <button class="btn-unit-quiz" onclick="startQuiz('unit', 9)">
-                <span>📝 進行【菜單商品】單元隨堂考 (${(categoryQuizBank[9] || []).length}題)</span>
+              <button class="btn-unit-quiz" onclick="startQuiz('unit', 10)">
+                <span>📝 進行【菜單商品】單元隨堂考 (${(categoryQuizBank[10] || []).length}題)</span>
               </button>
               <button class="btn-final-quiz" onclick="startQuiz('final')">
                 <span>🏆 挑戰全模組綜合總考核 (${comprehensiveQuizBank.length}題)</span>
@@ -2593,7 +2699,7 @@
       // 上傳打卡紀錄至 Google 試算表
       const cat = sopData[catId];
       const count = completedCategories.length;
-      const pct = Math.round((count / 9) * 100);
+      const pct = Math.round((count / 10) * 100);
 
       sendPayloadToSheet({
         student_name: traineeProfile.name || "未登錄",
@@ -2601,8 +2707,8 @@
         action: action,
         category: cat ? cat.title : `分類${catId}`,
         score: "-",
-        progress: `${pct}% (${count}/9)`,
-        notes: `已累計完成 ${count} / 9 個系列研讀`
+        progress: `${pct}% (${count}/10)`,
+        notes: `已累計完成 ${count} / 10 個系列研讀`
       });
 
       showToast(`${action}：${categoryNames[catId]}`);
@@ -2627,6 +2733,16 @@
       for (let i = 1; i <= 6; i++) {
         const cat = sopData[i];
         if (!cat) continue;
+        cat.items.forEach(item => {
+          const text = `${item.name} ${item.sugar_level} ${item.main_ingredient} ${item.ingredients} ${item.soup_base} ${item.notes ? item.notes.join(' ') : ''}`.toLowerCase();
+          if (text.includes(kw)) {
+            matches.push({ catTitle: cat.title, item: item });
+          }
+        });
+      }
+
+      for (let i = 8; i <= 9; i++) {
+        const cat = sopData[i];
         cat.items.forEach(item => {
           const text = `${item.name} ${item.sugar_level} ${item.main_ingredient} ${item.ingredients} ${item.soup_base} ${item.notes ? item.notes.join(' ') : ''}`.toLowerCase();
           if (text.includes(kw)) {
@@ -2660,7 +2776,7 @@
             <div style="font-size: 0.72rem; color: var(--primary); font-weight: 700; margin-bottom: 4px;">📂 ${m.catTitle}</div>
             <div class="item-header">
               <h3 class="item-title">${it.name}</h3>
-              <span class="item-sugar-badge">${it.sugar_level}</span>
+              ${it.sugar_level ? `<span class="item-sugar-badge">${it.sugar_level}</span>` : ''}
             </div>
             <div class="item-specs">
               <div class="spec-row">
@@ -2709,6 +2825,8 @@
       const currentCatName = categoryNames[currentCategory] || "當前單元";
       const questionCount = (categoryQuizBank[currentCategory] || []).length;
       document.getElementById('chooserUnitTitle').innerText = `【${currentCatName}】單元隨堂考 (${questionCount}題)`;
+      document.getElementById('finalChooserTitle').innerText = `【全模組】綜合總考核 (${comprehensiveQuizBank.length}題)`;
+      document.getElementById('finalChooserDesc').innerText = `涵蓋 10 大分類全部標準規範，共 ${comprehensiveQuizBank.length} 題，依答對比例計分，滿分 100 分（80分合格）。門市正式結訓考核！`;
       document.getElementById('quizChooserModal').style.display = 'flex';
     }
 
@@ -2862,7 +2980,7 @@
       if (latestQuizScore === null) return;
 
       const count = completedCategories.length;
-      const pct = Math.round((count / 9) * 100);
+      const pct = Math.round((count / 10) * 100);
       const totalQ = currentQuizQuestions.length;
 
       let actionName = currentQuizMode === 'unit' ? '單元隨堂考' : '全模組總考核';
@@ -2877,7 +2995,7 @@
         action: actionName,
         category: catDesc,
         score: `${latestQuizScore} 分 (答對 ${latestCorrectCount}/${totalQ} 題)`,
-        progress: `${pct}% (${count}/9)`,
+        progress: `${pct}% (${count}/10)`,
         notes: noteDesc
       });
 
@@ -2921,14 +3039,14 @@
 
       // 登錄時回傳一筆「登入建立」
       const count = completedCategories.length;
-      const pct = Math.round((count / 9) * 100);
+      const pct = Math.round((count / 10) * 100);
       sendPayloadToSheet({
         student_name: traineeProfile.name,
         store_branch: traineeProfile.branch,
         action: "登入系統",
         category: "-",
         score: "-",
-        progress: `${pct}% (${count}/9)`,
+        progress: `${pct}% (${count}/10)`,
         notes: "首次綁定或更新學員資料"
       });
     }
@@ -3130,14 +3248,14 @@
 
           // 回傳登入打卡
           const count = completedCategories.length;
-          const pct = Math.round((count / 9) * 100);
+          const pct = Math.round((count / 10) * 100);
           sendPayloadToSheet({
             student_name: data.name,
             store_branch: data.branch || "門市部",
             action: "登入系統",
             category: "-",
             score: "-",
-            progress: `${pct}% (${count}/9)`,
+            progress: `${pct}% (${count}/10)`,
             notes: "通過學員名冊驗證進入系統"
           });
         } else {
